@@ -6,7 +6,6 @@
 3. *熟悉Http协议，对Https原理有一定了解*
 4. _阅读过Retrofit、Okhttp、Glide、LeakCanary等开源库源码，最好了解内部实现原理_
 5. _了解并使用过Google官方提供的Jetpack工具库_
-6. _了解或做过Arcgis相关_
 7. _有扎实的数据结构基础和掌握基础算法，了解常用数据结构HashMap、链表、栈结构等内部实现原理_
 7. _对Kotlin语言有了解_
 8. _有良好的沟通能力和团队合作精神_
