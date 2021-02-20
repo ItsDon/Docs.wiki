@@ -2,7 +2,7 @@
 #### 任职要求
 0. *熟练掌握Java语言*
 1. *熟练掌握Android四大组件和SDK的运用*
-2. *能熟练使用Android Studio和Git等开发工具*
+2. *熟练使用Android Studio和Git等开发工具*
 3. *熟悉Http协议，对Https原理有一定了解*
 4. _阅读过Retrofit、Okhttp、Glide、LeakCanary等开源库源码，最好了解内部实现原理_
 5. _了解并使用过Google官方提供的Jetpack工具库_
