@@ -1,5 +1,6 @@
 
 #### 任职要求
+
 0. *熟练掌握Java语言*
 1. *熟练掌握Android四大组件和SDK的运用*
 2. *熟练使用Android Studio和Git等开发工具*
